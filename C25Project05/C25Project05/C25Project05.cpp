@@ -1,11 +1,12 @@
-// C25Project05.cpp : This file contains the 'main' function. Program execution begins and ends there.
-//
 
 #include <iostream>
-
+using namespace std;
 int main()
 {
-    std::cout << "Hello World!\n";
+	int num;
+	cin >> num;
+	if (num % 2 == 0)cout << "Even";
+	else cout << "Odd";
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
